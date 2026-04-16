@@ -23,24 +23,25 @@ export default defineConfig({
       less: {
         javascriptEnabled: true,
         modifyVars: {
-          'primary-color': '#3182ce',
+          'primary-color': '#1890ff',
           'layout-body-background': '#f8f9fa',
-          'layout-header-background': '#1e3c72',
-          'layout-sider-background': '#1a365d',
-          'menu-dark-bg': '#1a365d',
-          'menu-dark-submenu-bg': '#1e3c72',
-          'menu-dark-color': '#ffffff',
-          'menu-dark-selected-item-bg': '#3182ce',
-          'menu-dark-selected-item-text-color': '#ffffff',
+          'layout-header-background': '#ffffff',
+          'layout-sider-background': '#ffffff',
+          'menu-dark-bg': '#ffffff',
+          'menu-dark-submenu-bg': '#f8f9fa',
+          'menu-dark-color': '#333333',
+          'menu-dark-selected-item-bg': '#e6f7ff',
+          'menu-dark-selected-item-text-color': '#1890ff',
           'text-color': '#333333',
           'text-color-secondary': '#666666',
           'border-color-base': '#e8e8e8',
-          'btn-primary-bg': '#3182ce',
-          'btn-primary-border': '#3182ce',
-          'btn-primary-hover-bg': '#2c5282',
-          'btn-primary-hover-border': '#2c5282',
+          'btn-primary-bg': '#1890ff',
+          'btn-primary-border': '#1890ff',
+          'btn-primary-hover-bg': '#40a9ff',
+          'btn-primary-hover-border': '#40a9ff',
           'card-background': '#ffffff',
-          'card-border-radius': '8px'
+          'card-border-radius': '12px',
+          'box-shadow-base': '0 2px 8px rgba(0, 0, 0, 0.08)'
         }
       }
     }
