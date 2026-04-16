@@ -40,7 +40,8 @@ export default defineConfig({
           'btn-primary-hover-bg': '#2c5282',
           'btn-primary-hover-border': '#2c5282',
           'card-background': '#ffffff',
-          'card-border-radius': '8px'
+          'card-border-radius': '12px',
+          'box-shadow-base': '0 2px 8px rgba(0, 0, 0, 0.08)'
         }
       }
     }
