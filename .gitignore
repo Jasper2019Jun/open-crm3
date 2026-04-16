@@ -38,3 +38,5 @@ coverage/
 # Temporary
 *.tmp
 *.temp
+*/node_modules/*
+
